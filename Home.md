@@ -12,3 +12,9 @@ on:
 ```
 
 [ワークフローをトリガーするイベント](https://docs.github.com/ja/actions/reference/events-that-trigger-workflows#webhook-events)を参照。
+
+## Step2
+
+>ワークフロー中のすべてのジョブやステップから利用できる環境変数のmapです
+
+ここで環境変数を設定・定義する
